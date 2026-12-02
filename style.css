@@ -1,0 +1,411 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f3f5fa;
+    color: #263247;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 260px;
+    background: #14213d;
+    color: white;
+    padding: 25px 15px;
+    position: fixed;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+.sidebar h2 {
+    text-align: center;
+    font-size: 21px;
+}
+
+.university {
+    text-align: center;
+    color: #fca311;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-top: 5px;
+}
+
+.profile {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.avatar {
+    width: 65px;
+    height: 65px;
+    background: #fca311;
+    color: #14213d;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    margin: auto auto 12px;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.profile p {
+    color: #b8c5da;
+    margin-top: 5px;
+}
+
+nav a {
+    display: block;
+    color: #dce4f1;
+    text-decoration: none;
+    padding: 12px;
+    margin: 5px 0;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    background: #fca311;
+    color: #14213d;
+}
+
+.help {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 10px;
+    margin-top: 20px;
+}
+
+/* MAIN CONTENT */
+
+.main {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+    padding: 25px 35px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.topbar h2 {
+    color: #14213d;
+}
+
+.topbar p {
+    color: #7b8799;
+    margin-top: 5px;
+}
+
+.top-right {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    font-size: 14px;
+}
+
+.student-name {
+    font-weight: bold;
+}
+
+/* WELCOME */
+
+.welcome {
+    background: linear-gradient(120deg, #14213d, #274c77);
+    color: white;
+    padding: 35px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.welcome h1 {
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    margin: 7px 0;
+    color: #dce4f1;
+}
+
+.welcome-icon {
+    font-size: 65px;
+}
+
+/* SECTION TITLES */
+
+.section-title {
+    color: #14213d;
+    margin: 30px 0 18px;
+    font-size: 22px;
+}
+
+.content-section {
+    scroll-margin-top: 20px;
+}
+
+/* DASHBOARD CARDS */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.stat-card {
+    padding: 23px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+.stat-card span {
+    font-size: 28px;
+}
+
+.stat-card h3 {
+    font-size: 28px;
+    margin: 12px 0 5px;
+    color: #14213d;
+}
+
+.stat-card p {
+    color: #788397;
+}
+
+.blue { border-left: 5px solid #3182ce; }
+.purple { border-left: 5px solid #805ad5; }
+.green { border-left: 5px solid #38a169; }
+.orange { border-left: 5px solid #ed8936; }
+
+/* PANELS */
+
+.panel {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000008;
+    margin-bottom: 20px;
+}
+
+.attendance-number {
+    font-size: 38px;
+    font-weight: bold;
+    color: #38a169;
+    margin: 15px 0;
+}
+
+.progress {
+    height: 9px;
+    background: #e5eaf2;
+    border-radius: 10px;
+    margin: 15px 0;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 75%;
+    background: #3182ce;
+    border-radius: 10px;
+}
+
+.attendance-fill {
+    width: 92%;
+    background: #38a169;
+}
+
+.attendance-details {
+    display: flex;
+    gap: 50px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.attendance-details b {
+    display: block;
+    margin-top: 8px;
+    color: #14213d;
+    font-size: 20px;
+}
+
+/* COURSES */
+
+.course-grid,
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.course-card,
+.feature-card {
+    background: white;
+    padding: 23px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000008;
+    transition: 0.3s;
+}
+
+.course-card:hover,
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 20px #00000012;
+}
+
+.course-card span {
+    font-size: 30px;
+}
+
+.course-card h3,
+.feature-card h3 {
+    color: #14213d;
+    margin: 12px 0;
+}
+
+.course-card p,
+.feature-card p {
+    color: #788397;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.course-card a,
+.feature-card a {
+    display: inline-block;
+    margin-top: 12px;
+    text-decoration: none;
+    color: #3182ce;
+    font-weight: bold;
+}
+
+/* TABLES */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px;
+}
+
+.panel {
+    overflow-x: auto;
+}
+
+th, td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #edf0f5;
+    font-size: 14px;
+}
+
+th {
+    background: #f1f5fb;
+    color: #14213d;
+}
+
+.completed {
+    color: #269b58;
+    font-weight: bold;
+}
+
+.pending {
+    color: #e58a18;
+    font-weight: bold;
+}
+
+/* PROFILE */
+
+.profile-info p {
+    padding: 12px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.announcement p {
+    padding: 15px 5px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 25px;
+    background: #14213d;
+    color: white;
+    border-radius: 12px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .course-grid,
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .container {
+        display: block;
+    }
+
+    .main {
+        margin-left: 0;
+        width: 100%;
+        padding: 18px;
+    }
+
+    .topbar {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    .welcome {
+        padding: 22px;
+    }
+
+    .stats,
+    .course-grid,
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .attendance-details {
+        gap: 20px;
+    }
+}

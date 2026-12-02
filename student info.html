@@ -1,0 +1,414 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | DR. RVR & NRI University</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>DR. RVR & NRI</h2>
+        <p class="university">UNIVERSITY</p>
+
+        <div class="profile">
+            <div class="avatar">LP</div>
+            <h3>Lakshmi Prasanna</h3>
+            <p>Student | CSM</p>
+        </div>
+
+        <nav>
+            <a href="#dashboard" class="active">🏠 Dashboard</a>
+            <a href="#attendance">📅 Attendance</a>
+            <a href="#courses">📚 My Courses</a>
+            <a href="#practice">✍ Practice</a>
+            <a href="#assessments">📝 Assessments</a>
+            <a href="#labs">💻 Virtual Labs</a>
+            <a href="#leaderboard">🏆 Leaderboard</a>
+            <a href="#trainings">🎯 Trainings</a>
+            <a href="#timetable">🗓 Timetable</a>
+            <a href="#results">📊 Results</a>
+            <a href="#announcements">📢 Announcements</a>
+            <a href="#resources">📂 Study Materials</a>
+            <a href="#profile">👤 My Profile</a>
+        </nav>
+
+        <a href="#help" class="help">❓ Help & Support</a>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <h2>Student Dashboard</h2>
+                <p>Welcome back! Here's your academic overview.</p>
+            </div>
+            <div class="top-right">
+                <span>🔔 Notifications</span>
+                <span class="student-name">Lakshmi Prasanna</span>
+            </div>
+        </header>
+
+        <!-- DASHBOARD -->
+        <section id="dashboard">
+            <div class="welcome">
+                <div>
+                    <h1>Hello, Lakshmi! 👋</h1>
+                    <p>Welcome to your student information portal.</p>
+                    <p>Department: Computer Science and Engineering (CSM)</p>
+                </div>
+                <div class="welcome-icon">🎓</div>
+            </div>
+
+            <h2 class="section-title">Academic Overview</h2>
+
+            <div class="stats">
+                <div class="stat-card blue">
+                    <span>📅</span>
+                    <h3>92%</h3>
+                    <p>Attendance</p>
+                </div>
+
+                <div class="stat-card purple">
+                    <span>📚</span>
+                    <h3>08</h3>
+                    <p>Enrolled Courses</p>
+                </div>
+
+                <div class="stat-card green">
+                    <span>🏆</span>
+                    <h3>15</h3>
+                    <p>Leaderboard Rank</p>
+                </div>
+
+                <div class="stat-card orange">
+                    <span>📝</span>
+                    <h3>06</h3>
+                    <p>Pending Assessments</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ATTENDANCE -->
+        <section id="attendance" class="content-section">
+            <h2 class="section-title">Student Attendance</h2>
+            <div class="panel">
+                <h3>Overall Attendance</h3>
+                <div class="attendance-number">92%</div>
+                <div class="progress">
+                    <div class="progress-fill attendance-fill"></div>
+                </div>
+                <p>Present: 92 Days | Absent: 8 Days</p>
+
+                <div class="attendance-details">
+                    <div>Working Days <b>100</b></div>
+                    <div>Present Days <b>92</b></div>
+                    <div>Absent Days <b>8</b></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COURSES -->
+        <section id="courses" class="content-section">
+            <h2 class="section-title">My Courses</h2>
+            <div class="course-grid">
+                <div class="course-card">
+                    <span>🐍</span>
+                    <h3>Python Programming</h3>
+                    <p>Faculty: Course Instructor</p>
+                    <p>Progress: 85%</p>
+                    <div class="progress">
+                        <div class="progress-fill" style="width:85%"></div>
+                    </div>
+                    <a href="#resources">View Course</a>
+                </div>
+
+                <div class="course-card">
+                    <span>🌐</span>
+                    <h3>Web Development</h3>
+                    <p>Faculty: Course Instructor</p>
+                    <p>Progress: 75%</p>
+                    <div class="progress">
+                        <div class="progress-fill" style="width:75%"></div>
+                    </div>
+                    <a href="#resources">View Course</a>
+                </div>
+
+                <div class="course-card">
+                    <span>🗄️</span>
+                    <h3>Database Management</h3>
+                    <p>Faculty: Course Instructor</p>
+                    <p>Progress: 65%</p>
+                    <div class="progress">
+                        <div class="progress-fill" style="width:65%"></div>
+                    </div>
+                    <a href="#resources">View Course</a>
+                </div>
+
+                <div class="course-card">
+                    <span>🤖</span>
+                    <h3>Artificial Intelligence</h3>
+                    <p>Faculty: Course Instructor</p>
+                    <p>Progress: 80%</p>
+                    <div class="progress">
+                        <div class="progress-fill" style="width:80%"></div>
+                    </div>
+                    <a href="#resources">View Course</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRACTICE -->
+        <section id="practice" class="content-section">
+            <h2 class="section-title">Practice Zone</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>💻 Coding Practice</h3>
+                    <p>Improve your programming skills.</p>
+                    <a href="#resources">Start Practicing →</a>
+                </div>
+                <div class="feature-card">
+                    <h3>🧠 Aptitude Practice</h3>
+                    <p>Develop logical and analytical thinking.</p>
+                    <a href="#resources">Start Practicing →</a>
+                </div>
+                <div class="feature-card">
+                    <h3>📖 Subject Practice</h3>
+                    <p>Revise your academic subjects.</p>
+                    <a href="#resources">Explore Topics →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ASSESSMENTS -->
+        <section id="assessments" class="content-section">
+            <h2 class="section-title">Assessments</h2>
+            <div class="panel">
+                <table>
+                    <tr>
+                        <th>Assessment</th>
+                        <th>Subject</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                    </tr>
+                    <tr>
+                        <td>Internal Test 1</td>
+                        <td>Python</td>
+                        <td>10 Dec 2026</td>
+                        <td><span class="completed">Completed</span></td>
+                    </tr>
+                    <tr>
+                        <td>Assignment 2</td>
+                        <td>Web Development</td>
+                        <td>12 Dec 2026</td>
+                        <td><span class="pending">Pending</span></td>
+                    </tr>
+                    <tr>
+                        <td>Online Quiz</td>
+                        <td>DBMS</td>
+                        <td>15 Dec 2026</td>
+                        <td><span class="pending">Upcoming</span></td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <!-- LABS -->
+        <section id="labs" class="content-section">
+            <h2 class="section-title">Virtual Labs</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>🐍 Python Lab</h3>
+                    <p>Programming experiments and exercises.</p>
+                    <a href="#resources">Open Lab →</a>
+                </div>
+                <div class="feature-card">
+                    <h3>🌐 Web Technology Lab</h3>
+                    <p>HTML and CSS practical exercises.</p>
+                    <a href="#resources">Open Lab →</a>
+                </div>
+                <div class="feature-card">
+                    <h3>🗄️ Database Lab</h3>
+                    <p>Database queries and practical work.</p>
+                    <a href="#resources">Open Lab →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- LEADERBOARD -->
+        <section id="leaderboard" class="content-section">
+            <h2 class="section-title">🏆 Student Leaderboard</h2>
+            <div class="panel">
+                <table>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Student Name</th>
+                        <th>Department</th>
+                        <th>Points</th>
+                    </tr>
+                    <tr>
+                        <td>🥇 1</td>
+                        <td>Student A</td>
+                        <td>CSM</td>
+                        <td>980</td>
+                    </tr>
+                    <tr>
+                        <td>🥈 2</td>
+                        <td>Student B</td>
+                        <td>CSE</td>
+                        <td>950</td>
+                    </tr>
+                    <tr>
+                        <td>🥉 3</td>
+                        <td>Student C</td>
+                        <td>CSM</td>
+                        <td>920</td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Lakshmi Prasanna</td>
+                        <td>CSM</td>
+                        <td>780</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <!-- TRAININGS -->
+        <section id="trainings" class="content-section">
+            <h2 class="section-title">Training & Placement</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>🚀 Full Stack Development</h3>
+                    <p>Learn frontend and backend development.</p>
+                    <a href="#resources">View Training →</a>
+                </div>
+                <div class="feature-card">
+                    <h3>📊 Data Science</h3>
+                    <p>Learn Python, SQL and data analysis.</p>
+                    <a href="#resources">View Training →</a>
+                </div>
+                <div class="feature-card">
+                    <h3>🎯 Placement Preparation</h3>
+                    <p>Prepare for technical and HR interviews.</p>
+                    <a href="#resources">View Training →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- TIMETABLE -->
+        <section id="timetable" class="content-section">
+            <h2 class="section-title">Class Timetable</h2>
+            <div class="panel">
+                <table>
+                    <tr>
+                        <th>Time</th>
+                        <th>Monday</th>
+                        <th>Tuesday</th>
+                        <th>Wednesday</th>
+                    </tr>
+                    <tr>
+                        <td>9:00 - 10:00</td>
+                        <td>Python</td>
+                        <td>DBMS</td>
+                        <td>Mathematics</td>
+                    </tr>
+                    <tr>
+                        <td>10:00 - 11:00</td>
+                        <td>Web Technology</td>
+                        <td>Python</td>
+                        <td>AI</td>
+                    </tr>
+                    <tr>
+                        <td>11:00 - 12:00</td>
+                        <td>Mathematics</td>
+                        <td>English</td>
+                        <td>DBMS</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <!-- RESULTS -->
+        <section id="results" class="content-section">
+            <h2 class="section-title">Academic Results</h2>
+            <div class="stats">
+                <div class="stat-card blue">
+                    <h3>8.8</h3>
+                    <p>Current SGPA</p>
+                </div>
+                <div class="stat-card green">
+                    <h3>9.0</h3>
+                    <p>Previous SGPA</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ANNOUNCEMENTS -->
+        <section id="announcements" class="content-section">
+            <h2 class="section-title">Announcements</h2>
+            <div class="panel announcement">
+                <p>📢 <b>University Notice:</b> Upcoming internal examinations.</p>
+                <p>📢 <b>Training Update:</b> New technical training sessions available.</p>
+                <p>📢 <b>Event:</b> Technical workshop registration is open.</p>
+            </div>
+        </section>
+
+        <!-- STUDY MATERIALS -->
+        <section id="resources" class="content-section">
+            <h2 class="section-title">Study Materials</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>📕 Lecture Notes</h3>
+                    <p>Subject-wise notes and PDFs.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📘 E-Books</h3>
+                    <p>Reference books and learning resources.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📄 Previous Papers</h3>
+                    <p>Previous examination question papers.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROFILE -->
+        <section id="profile" class="content-section">
+            <h2 class="section-title">My Student Profile</h2>
+            <div class="panel profile-info">
+                <p><b>Name:</b> Lakshmi Prasanna</p>
+                <p><b>University:</b> DR. RVR & NRI University</p>
+                <p><b>Roll Number:</b> 26001329</p>
+                <p><b>Department:</b> CSM</p>
+                <p><b>Section:</b> 7</p>
+                <p><b>Academic Year:</b> 2026-2027</p>
+            </div>
+        </section>
+
+        <!-- SUPPORT -->
+        <section id="help" class="content-section">
+            <h2 class="section-title">Help & Support</h2>
+            <div class="panel">
+                <h3>Need Assistance?</h3>
+                <p>Contact your department office for academic assistance.</p>
+                <p>Email: university support office</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 DR. RVR & NRI University | Student Information Portal</p>
+            <p>Learn • Practice • Achieve</p>
+        </footer>
+
+    </main>
+</div>
+
+</body>
+</html>
